@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy — BibliaTok</title>
+  <meta name="description" content="Official Privacy Policy for BibliaTok (com.bibliatok.app).">
+  <style>
+    :root {
+      --bg: #F8F8F2;
+      --surface: #FFFFFF;
+      --text: #273A32;
+      --muted: #586155;
+      --accent: #3D5B47;
+      --soft: #E7ECDF;
+      --line: #E1E4DA;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #17241F;
+        --surface: #202F28;
+        --text: #E7EBDD;
+        --muted: #A3B0A2;
+        --accent: #C4D2AD;
+        --soft: #2B3D31;
+        --line: #35463A;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+    main { max-width: 720px; margin: 0 auto; padding: 40px 22px 72px; }
+    header { border-bottom: 1px solid var(--line); padding-bottom: 24px; margin-bottom: 32px; }
+    .eyebrow { font-size: 12px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: var(--accent); margin: 0 0 8px; }
+    h1 { font-family: Georgia, "Times New Roman", serif; font-size: clamp(28px, 5vw, 38px); line-height: 1.2; margin: 0 0 12px; letter-spacing: -0.02em; }
+    h2 { font-family: Georgia, "Times New Roman", serif; font-size: 22px; line-height: 1.3; margin: 34px 0 10px; letter-spacing: -0.01em; }
+    p, li { color: var(--text); font-size: 15px; }
+    .meta { color: var(--muted); font-size: 14px; margin: 0; }
+    .nav { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 16px; font-size: 14px; }
+    .card { background: var(--soft); border-radius: 14px; padding: 18px 20px; margin: 22px 0; }
+    .card p { margin: 0; }
+    a { color: var(--accent); text-underline-offset: 3px; }
+    ul { padding-left: 20px; }
+    li { margin-bottom: 8px; }
+    footer { margin-top: 48px; padding-top: 22px; border-top: 1px solid var(--line); font-size: 13px; color: var(--muted); }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <p class="eyebrow">BibliaTok</p>
+      <h1>Privacy Policy</h1>
+      <p class="meta">App: <strong>BibliaTok: Scrollea la Biblia</strong> (<code>com.bibliatok.app</code>) · Developer: <strong>Juan Pablo Vigo</strong> · Last updated: December 7, 2026</p>
+      <nav class="nav" aria-label="Language and legal pages">
+        <a href="./index.html">Leer en español</a>
+        <a href="./delete-account.html">Data &amp; account deletion</a>
+        <a href="./terms.html">Terms of use</a>
+      </nav>
+    </header>
+
+    <div class="card">
+      <p><strong>Summary:</strong> BibliaTok is built for offline Bible reading. Your preferences, reading progress, reading plans, saved passages, and personal notes are stored locally on your device. No account is required to read.</p>
+    </div>
+
+    <h2>1. Developer &amp; Contact</h2>
+    <p>The developer responsible for the <strong>BibliaTok</strong> mobile application (package ID <code>com.bibliatok.app</code>) is <strong>Juan Pablo Vigo</strong>.</p>
+    <p>For privacy inquiries, data deletion requests, or support, contact: <a href="mailto:bibliatokbiblia@gmail.com">bibliatokbiblia@gmail.com</a>.</p>
+
+    <h2>2. Data Stored Locally on Your Device</h2>
+    <p>BibliaTok stores the following information strictly on your device:</p>
+    <ul>
+      <li>Selected Bible edition, color theme, font family, and text size.</li>
+      <li>Reading position, completed chapters, reading plans, and daily streak.</li>
+      <li>Saved passages and personal notes you write.</li>
+      <li>Optional daily reminder time if you choose to enable local notifications.</li>
+    </ul>
+    <p>Personal notes and reading progress are not synced to any server and remain under your sole control on your device.</p>
+
+    <h2>3. Device Permissions &amp; Features</h2>
+    <ul>
+      <li><strong>Notifications (optional):</strong> Requested only if you choose a daily reading reminder time. Reminders are scheduled locally on your device and can be disabled anytime in the app or system settings.</li>
+      <li><strong>Sharing &amp; Clipboard:</strong> Copying or sharing a verse text or image uses your device's native share sheet. You choose the recipient and destination app.</li>
+    </ul>
+
+    <h2>4. Current Offline Reader Release</h2>
+    <p>The offline reader release of BibliaTok operates without user accounts, advertisements, in-app purchases, AI study services, or external analytics. In this release, BibliaTok does not collect, transmit, or share personal user data with third parties.</p>
+
+    <h2>5. Optional Online Features (When Enabled)</h2>
+    <p>If optional online features are enabled in future releases, they operate under the following principles:</p>
+    <ul>
+      <li><strong>Account &amp; Sign-In (Auth0):</strong> Optional OAuth 2.0 + PKCE authentication handled by Auth0. Credentials are stored in the device's secure storage. Our server uses a derived subject identifier solely to verify access and quotas.</li>
+      <li><strong>AI Bible Study (OpenAI):</strong> When you choose to use <em>Study</em>, the selected passage text, edition, reference, local chapter context, and your question are sent to our server and OpenAI to generate an answer. <strong>Your personal notes and reading history are never sent.</strong> If you explicitly report an AI response, a copy of that response and reason is retained for up to 90 days for review.</li>
+      <li><strong>Subscriptions (Google Play / Apple App Store &amp; RevenueCat):</strong> Purchases are processed exclusively by Google Play or Apple App Store and verified via RevenueCat. BibliaTok never receives payment card details.</li>
+      <li><strong>Advertising (Google AdMob):</strong> Disabled initially. If enabled later, only non-personalized ads are requested after obtaining required consent (UMP), without sending scripture passages, personal notes, or user location.</li>
+      <li><strong>Optional Usage Measurement:</strong> Off by default (strict opt-in). If consented, sends aggregate usage events and campaign UTM parameters tied to a random installation ID (never name, email, notes, questions, or scripture text), retained for up to 90 days and deletable on request from inside the app.</li>
+    </ul>
+
+    <h2>6. Children's Privacy</h2>
+    <p>BibliaTok is not directed to children under 13 and does not knowingly collect personal information from children under 13. If you believe a child has provided personal data, please email <a href="mailto:bibliatokbiblia@gmail.com">bibliatokbiblia@gmail.com</a> so we can promptly delete it.</p>
+
+    <h2>7. Deleting Your Data &amp; Account</h2>
+    <ul>
+      <li><strong>Local data (Android):</strong> Go to <em>Settings → Apps → BibliaTok → Storage → Clear data</em>, or uninstall the app.</li>
+      <li><strong>Local data (iOS):</strong> Uninstall the app from your device.</li>
+      <li><strong>Online account (if created):</strong> Delete your account directly in-app (<em>Tu lectura → Cuenta y suscripción → Eliminar mi cuenta</em>), review our <a href="./delete-account.html">account deletion page</a>, or email <a href="mailto:bibliatokbiblia@gmail.com">bibliatokbiblia@gmail.com</a>. Note: deleting an account does not cancel an active Google Play or App Store subscription.</li>
+    </ul>
+
+    <h2>8. Changes to This Policy</h2>
+    <p>We may update this Privacy Policy as features evolve. Any changes will be posted on this page with an updated effective date.</p>
+
+    <footer>
+      <p>© 2026 Juan Pablo Vigo · BibliaTok · Contact: <a href="mailto:bibliatokbiblia@gmail.com">bibliatokbiblia@gmail.com</a></p>
+    </footer>
+  </main>
+</body>
+</html>
